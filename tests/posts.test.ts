@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { createPost, getPostsByAuthor, countPostsByAuthor } from "../src/posts.ts";
-import type { Post } from "../src/posts.ts";
+import { createPost, getPostsByAuthor, countPostsByAuthor } from "../src/posts.js";
+import type { Post } from "../src/posts.js";
 
 // group the main behaviors for creating, filtering, and counting posts.
 describe("posts functions", () => {
