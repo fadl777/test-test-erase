@@ -10,9 +10,15 @@ describe("user related fns", () => {
     });
 
     expect(newUser).toEqual({
-      avatar: "image.jpeg",
-      email: "example@example.com",
-      name: "example name",
+      "address": {
+     "city": null,
+     "country": null,
+   },
+    "avatar": "image.jpeg",
+    "email": "example@example.com",
+   "id": 1,
+    "name": "example name",
+   "skills": [],
     });
   });
   it("check for object formatting", () => {
